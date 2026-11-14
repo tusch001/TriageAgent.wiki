@@ -161,8 +161,3 @@ Add *one* for each record whose status is exactly failed. A missing status leave
 
 If the next record has no status, what is the failed count after you check it? 2
 
-### Read an optional field in Python
-
-File `triage.py` · Package none · Section status lookup
-
-
